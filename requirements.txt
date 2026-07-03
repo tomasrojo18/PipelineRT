@@ -1,0 +1,3 @@
+# Sin dependencias externas: usa urllib de la librería estándar de Python
+# para no depender del SDK oficial y mantener el proyecto liviano.
+# Si preferís usar el SDK oficial, instalá: anthropic
